@@ -264,19 +264,21 @@ export function ContactSection() {
         </Container>
       </Section>
 
-      {/* Centered Footer matching the reference image */}
-      <footer className="w-full bg-card/80 border-t border-border/60 py-10">
+      {/* Minimalist Footer */}
+      <footer className="w-full border-t border-border/60 bg-card/60 py-8">
         <Container>
-          <div className="flex flex-col items-center text-center space-y-3">
-            <div className="text-lg font-bold text-foreground">
-              {t("authorName")}
-            </div>
-            <p className="text-xs text-muted-foreground">{t("footerNote")}</p>
-            <div className="flex items-center gap-4 pt-2">
+          <div className="flex flex-col-reverse items-center justify-between gap-4 sm:flex-row">
+            <p className="text-xs font-mono text-muted-foreground">
+              © 2026{" "}
+              <span className="font-semibold text-foreground">
+                {t("authorName")}
+              </span>
+            </p>
+            <div className="flex items-center gap-3">
               <a
                 href="mailto:huyenduc0601@gmail.com"
                 aria-label="Email"
-                className="flex h-9 w-9 items-center justify-center rounded-full bg-foreground text-background transition-transform hover:scale-110 hover:bg-primary hover:text-white"
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-border/70 bg-background text-muted-foreground transition-all hover:scale-105 hover:border-primary hover:bg-primary hover:text-white"
               >
                 <Mail className="size-4" />
               </a>
@@ -285,14 +287,14 @@ export function ContactSection() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub"
-                className="flex h-9 w-9 items-center justify-center rounded-full bg-foreground text-background transition-transform hover:scale-110 hover:bg-primary hover:text-white"
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-border/70 bg-background text-muted-foreground transition-all hover:scale-105 hover:border-primary hover:bg-primary hover:text-white"
               >
                 <GithubIcon className="size-4" />
               </a>
               <a
                 href="tel:0838941181"
                 aria-label="Phone"
-                className="flex h-9 w-9 items-center justify-center rounded-full bg-foreground text-background transition-transform hover:scale-110 hover:bg-primary hover:text-white"
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-border/70 bg-background text-muted-foreground transition-all hover:scale-105 hover:border-primary hover:bg-primary hover:text-white"
               >
                 <Phone className="size-4" />
               </a>
